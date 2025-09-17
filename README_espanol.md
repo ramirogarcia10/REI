@@ -97,6 +97,7 @@ El servicio genera resultados en stdout en el siguiente formato:
 ```
 https://is.gd/tLsS5u, https://www.rei.com/c/mountain-bike-helmets
 https://is.gd/0mPVgH, https://www.rei.com/b/arcteryx/c/mens-insulated-jackets?ir=brand%3Aarcteryx%3Bcategory%3Amens-clothing&r=b%3Bcategory%3Amens-clothing%7Cmens-jackets%7Cmens-insulated-jackets
+https://is.gd/f6WYnW, https://www.rei.com/events/a/camping-and-hiking?course.type.name=OUTDOOR_SCHOOL_CLASS%3Bt_ex&course.type.name=OUTREACH_CLASS%3Bt_ex&course.activityLevel.name=RELAXED%3Bt_ex
 ```
 
 Cada línea contiene:
